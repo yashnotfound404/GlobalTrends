@@ -1,0 +1,24 @@
+# Ignore node modules and build outputs in all subprojects
+**/node_modules/
+**/dist/
+**/build/
+**/.vite/
+
+# Logs
+**/npm-debug.log*
+**/yarn-debug.log*
+**/yarn-error.log*
+**/pnpm-debug.log*
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Environment files
+**/.env
+**/.env.*.local
+
+task-manager/frontend/.env
+task-manager/backend/.env
